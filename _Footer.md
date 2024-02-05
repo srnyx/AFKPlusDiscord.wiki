@@ -1,6 +1,6 @@
 [Modrinth]: https://modrinth.com/plugin/afkplusdiscord
 [Hangar]: https://hangar.papermc.io/srnyx/AFKPlusDiscord
-[Spigot]: https://spigotmc.org/resources/123456
+[Spigot]: https://spigotmc.org/resources/114950
 [Bukkit]: https://dev.bukkit.org/projects/afkplusdiscord
 [GitHub]: https://github.com/srnyx/afkplusdiscord/releases
 
